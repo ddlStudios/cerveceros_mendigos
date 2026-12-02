@@ -1,20 +1,20 @@
 {
   "addons": {
     "CervecerosMendigosGeneral": {
-      "version": "3.6",
-      "sha256": "144c429cc6297cb31a42a9a126b8d8a70d2ad4d8c445a2a2acf4dfeb6e52a454"
+      "version": "3.7",
+      "sha256": "be73bbacc3fb9b6029f5988fda2bf4886626bf5854650bc93f4ec3833c05830d"
     },
     "CervecerosMendigosPvP": {
-      "version": "3.6",
-      "sha256": "ad678e419158bbcfe673cdd90e73102d40391476f3574fda88b3185591c1f4a7"
+      "version": "3.7",
+      "sha256": "8a6de02b28144b3ce774f0e1dabe5cd4d247907b8a3526c48e366fb99714ec05"
     },
     "CervecerosMendigosPvPOutdoor": {
-      "version": "3.6",
-      "sha256": "0a44879f60a58d846d43d4edacdc4cf2ef6d830caca03fcf332b3e9a65cc9fa8"
+      "version": "3.7",
+      "sha256": "7d6c3d49cc684197961bb20130ee790e8ad3b461d676c322d189b208127742f4"
     },
     "CervecerosMendigosClases": {
-      "version": "3.6",
-      "sha256": "ac5c7eb1870dbaf663fee6a6e4968f5ca012eb051b09b620816b02f9cab7054b"
+      "version": "3.7",
+      "sha256": "bb17a6b8e51404dcf3d98f02150b9fdc5ce6b967dae31c6fd373de51148cd668"
     }
   }
 }
